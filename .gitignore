@@ -1,0 +1,13 @@
+# Firebase Credentials (CRITICAL: Do not upload your service account key!)
+serviceAccountKey.json
+*.env
+
+# Python Cache and Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Generated Output Files
+*.pdf
